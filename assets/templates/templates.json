@@ -1,0 +1,19 @@
+{
+  "templates": [
+    {
+      "id": "park_hello",
+      "name": "Park Hello",
+      "file": "park_hello.json"
+    },
+    {
+      "id": "three_scenes",
+      "name": "Boat, Class, and Cocoa",
+      "file": "three_scenes.json"
+    },
+    {
+      "id": "cafe_notes",
+      "name": "Cafe Notes",
+      "file": "cafe_notes.json"
+    }
+  ]
+}

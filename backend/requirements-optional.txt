@@ -1,0 +1,4 @@
+# Optional voice cloning. Coqui XTTS-v2 uses the Coqui Public Model License
+# (non-commercial). Install only if you accept that license.
+# TTS>=0.22.0
+# torch

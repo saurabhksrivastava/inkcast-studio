@@ -1,0 +1,34 @@
+{
+  "characters": [
+    {
+      "id": "mira",
+      "name": "Mira",
+      "folder": "mira"
+    },
+    {
+      "id": "jonah",
+      "name": "Jonah",
+      "folder": "jonah"
+    },
+    {
+      "id": "asha",
+      "name": "Asha",
+      "folder": "asha"
+    },
+    {
+      "id": "kenji",
+      "name": "Kenji",
+      "folder": "kenji"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "folder": "pip"
+    },
+    {
+      "id": "lila",
+      "name": "Lila",
+      "folder": "lila"
+    }
+  ]
+}

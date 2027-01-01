@@ -1,0 +1,88 @@
+{
+  "name": "inkcast-studio",
+  "version": "1.1.0",
+  "description": "Offline studio that turns scenario scripts into voiced 2D cartoon videos",
+  "author": "Saurabh Kumar Srivastava",
+  "license": "MIT",
+  "homepage": "https://github.com/saurabhksrivastava/inkcast-studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saurabhksrivastava/inkcast-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/saurabhksrivastava/inkcast-studio/issues"
+  },
+  "main": "dist-electron/main.js",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build:ui": "vite build",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build": "npm run build:ui && npm run build:electron",
+    "start": "electron .",
+    "preview": "vite preview",
+    "dist:win": "npm run build && electron-builder --win nsis",
+    "dist:mac": "npm run build && electron-builder --mac",
+    "dist:linux": "npm run build && electron-builder --linux AppImage",
+    "release:win": "npm run build && electron-builder --win nsis --publish always",
+    "test:py": "python -m pytest backend/tests",
+    "test:packaged": "python scripts/smoke_packaged.py"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  },
+  "build": {
+    "appId": "studio.inkcast.app",
+    "productName": "InkCast Studio",
+    "copyright": "Copyright © 2026-2027 Saurabh Kumar Srivastava",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      { "from": "backend", "to": "backend", "filter": ["**/*", "!**/__pycache__/**", "!tests/**", "!**/.pytest_cache/**"] },
+      { "from": "assets", "to": "assets" },
+      { "from": "dist", "to": "dist" },
+      { "from": "scripts", "to": "scripts" },
+      { "from": "setup.bat", "to": "setup.bat" },
+      { "from": "launch.bat", "to": "launch.bat" }
+    ],
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "saurabhksrivastava",
+        "repo": "inkcast-studio"
+      }
+    ],
+    "win": {
+      "target": ["nsis"],
+      "artifactName": "InkCast-Studio-Setup-${version}.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "InkCast Studio",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "differentialPackage": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#121838"/>
+            <stop offset="1" stop-color="#302a56"/>
+          </linearGradient>
+        </defs>
+        <rect width="1920" height="1080" fill="url(#sky)"/>
+        
+            <circle cx="1630" cy="150" r="70" fill="#ece8c4"/>
+            <circle cx="180" cy="90" r="3" fill="#e6e6ff"/>
+            <circle cx="420" cy="140" r="3" fill="#e6e6ff"/>
+            <circle cx="760" cy="70" r="3" fill="#e6e6ff"/>
+            <circle cx="1100" cy="110" r="3" fill="#e6e6ff"/>
+            <rect x="80" y="480" width="160" height="280" fill="#242a48"/>
+            <rect x="280" y="400" width="180" height="360" fill="#1c2240"/>
+            <rect x="520" y="520" width="160" height="240" fill="#282e4e"/>
+            <rect x="760" y="360" width="180" height="400" fill="#181e3a"/>
+            <rect x="1040" y="460" width="170" height="300" fill="#222846"/>
+            <rect x="1300" y="390" width="180" height="370" fill="#1e2442"/>
+            <rect x="1560" y="500" width="160" height="260" fill="#262c4c"/>
+            
+        <rect y="820" width="1920" height="260" fill="#2a2834"/>
+        </svg>

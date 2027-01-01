@@ -1,0 +1,43 @@
+{
+  "music": [
+    {
+      "id": "park_theme",
+      "name": "Park Theme",
+      "file": "park_theme.wav"
+    },
+    {
+      "id": "night_theme",
+      "name": "Night Theme",
+      "file": "night_theme.wav"
+    },
+    {
+      "id": "cafe_theme",
+      "name": "Cafe Theme",
+      "file": "cafe_theme.wav"
+    }
+  ],
+  "sfx": [
+    {
+      "id": "whoosh",
+      "name": "Whoosh",
+      "file": "whoosh.wav"
+    },
+    {
+      "id": "chime",
+      "name": "Chime",
+      "file": "chime.wav"
+    },
+    {
+      "id": "splash",
+      "name": "Splash",
+      "file": "splash.wav"
+    },
+    {
+      "id": "footstep",
+      "name": "Footstep",
+      "file": "footstep.wav"
+    }
+  ],
+  "license": "MIT",
+  "origin": "original-procedural"
+}

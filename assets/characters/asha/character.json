@@ -1,0 +1,67 @@
+{
+  "id": "asha",
+  "name": "Asha",
+  "width": 420,
+  "height": 720,
+  "origin": "original-procedural",
+  "license": "MIT",
+  "layers": {
+    "body": "body.png",
+    "head": "head.png",
+    "eyes": {
+      "open": "eyes_open.png",
+      "half": "eyes_half.png",
+      "closed": "eyes_closed.png"
+    },
+    "brows": {
+      "neutral": "brows_neutral.png",
+      "happy": "brows_happy.png",
+      "angry": "brows_angry.png",
+      "sad": "brows_sad.png",
+      "surprised": "brows_surprised.png"
+    },
+    "mouth": {
+      "X": "mouth_X.png",
+      "A": "mouth_A.png",
+      "B": "mouth_B.png",
+      "C": "mouth_C.png",
+      "D": "mouth_D.png",
+      "E": "mouth_E.png",
+      "F": "mouth_F.png",
+      "G": "mouth_G.png",
+      "H": "mouth_H.png"
+    },
+    "arms": {
+      "left": {
+        "idle": "arm_l_idle.png",
+        "wave": "arm_l_wave.png",
+        "point": "arm_l_point.png",
+        "think": "arm_l_think.png",
+        "shrug": "arm_l_shrug.png"
+      },
+      "right": {
+        "idle": "arm_r_idle.png",
+        "wave": "arm_r_wave.png",
+        "point": "arm_r_point.png",
+        "think": "arm_r_think.png",
+        "shrug": "arm_r_shrug.png"
+      }
+    }
+  },
+  "visemeMap": {
+    "X": "X",
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E",
+    "F": "F",
+    "G": "G",
+    "H": "H"
+  },
+  "defaultVoice": "af_bella",
+  "anchor": {
+    "x": 210,
+    "y": 700
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "backgrounds": [
+    {
+      "id": "park",
+      "name": "Sunny Park",
+      "file": "park.png"
+    },
+    {
+      "id": "living_room",
+      "name": "Living Room",
+      "file": "living_room.png"
+    },
+    {
+      "id": "classroom",
+      "name": "Classroom",
+      "file": "classroom.png"
+    },
+    {
+      "id": "rooftop",
+      "name": "Night Rooftop",
+      "file": "rooftop.png"
+    },
+    {
+      "id": "studio",
+      "name": "Studio",
+      "file": "studio.png"
+    },
+    {
+      "id": "beach",
+      "name": "Beach",
+      "file": "beach.png"
+    },
+    {
+      "id": "forest",
+      "name": "Forest Path",
+      "file": "forest.png"
+    },
+    {
+      "id": "cafe",
+      "name": "Cafe",
+      "file": "cafe.png"
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "file": "bedroom.png"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "file": "kitchen.png"
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "file": "office.png"
+    },
+    {
+      "id": "street",
+      "name": "City Street",
+      "file": "street.png"
+    },
+    {
+      "id": "market",
+      "name": "Market",
+      "file": "market.png"
+    },
+    {
+      "id": "hospital",
+      "name": "Hospital Ward",
+      "file": "hospital.png"
+    },
+    {
+      "id": "shop",
+      "name": "Shop Interior",
+      "file": "shop.png"
+    },
+    {
+      "id": "village",
+      "name": "Village Lane",
+      "file": "village.png"
+    },
+    {
+      "id": "city_night",
+      "name": "City Night",
+      "file": "city_night.png"
+    },
+    {
+      "id": "playground",
+      "name": "Playground",
+      "file": "playground.png"
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "file": "library.png"
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "file": "garden.png"
+    },
+    {
+      "id": "station",
+      "name": "Train Station",
+      "file": "station.png"
+    },
+    {
+      "id": "courtyard",
+      "name": "Courtyard",
+      "file": "courtyard.png"
+    }
+  ],
+  "license": "MIT",
+  "origin": "original-vector"
+}

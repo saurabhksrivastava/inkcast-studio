@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Build
+dist/
+dist-electron/
+release/
+out/
+*.tsbuildinfo
+
+# Local runtime data (models, generated media, user projects cache)
+data/
+models/
+vendor/rhubarb/
+vendor/piper/
+vendor/ffmpeg/
+vendor/espeak/
+vendor/espeak-ng/
+*.onnx
+*.bin
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Test / demo outputs
+backend/tests/output/
+demo-output/
+*.mp4
+*.wav
+*.mp3
+
+# Keep original studio library audio
+!assets/
+!assets/**
+
+# Electron
+*.asar

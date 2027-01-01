@@ -1,0 +1,9 @@
+# Scene: Park hello
+@bg park
+@camera zoom 1.0 pan 0 0
+
+MIRA [happy] [enter left] [voice:af_heart]: Hi Jonah! {pause 0.3} Want to hear a story?
+JONAH [wave] [enter right] [voice:am_michael]: Sure. I have a minute before class.
+MIRA [surprised] [point]: Look, a paper boat in the fountain.
+JONAH [happy] [think]: We could race them to the far edge.
+MIRA [happy]: Deal. Loser buys cocoa.

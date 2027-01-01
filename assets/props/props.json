@@ -1,0 +1,408 @@
+{
+  "props": [
+    {
+      "id": "laptop",
+      "name": "Laptop",
+      "file": "laptop.png",
+      "category": "tech"
+    },
+    {
+      "id": "desktop",
+      "name": "Desktop PC",
+      "file": "desktop.png",
+      "category": "tech"
+    },
+    {
+      "id": "phone",
+      "name": "Mobile Phone",
+      "file": "phone.png",
+      "category": "tech"
+    },
+    {
+      "id": "tablet",
+      "name": "Tablet",
+      "file": "tablet.png",
+      "category": "tech"
+    },
+    {
+      "id": "headphones",
+      "name": "Headphones",
+      "file": "headphones.png",
+      "category": "tech"
+    },
+    {
+      "id": "tv",
+      "name": "Television",
+      "file": "tv.png",
+      "category": "tech"
+    },
+    {
+      "id": "camera",
+      "name": "Camera",
+      "file": "camera.png",
+      "category": "tech"
+    },
+    {
+      "id": "microphone",
+      "name": "Microphone",
+      "file": "microphone.png",
+      "category": "tech"
+    },
+    {
+      "id": "book",
+      "name": "Story Book",
+      "file": "book.png",
+      "category": "stationery"
+    },
+    {
+      "id": "books",
+      "name": "Book Stack",
+      "file": "books.png",
+      "category": "stationery"
+    },
+    {
+      "id": "pen",
+      "name": "Pen",
+      "file": "pen.png",
+      "category": "stationery"
+    },
+    {
+      "id": "notebook",
+      "name": "Notebook",
+      "file": "notebook.png",
+      "category": "stationery"
+    },
+    {
+      "id": "pencil",
+      "name": "Pencil",
+      "file": "pencil.png",
+      "category": "stationery"
+    },
+    {
+      "id": "bag",
+      "name": "Hand Bag",
+      "file": "bag.png",
+      "category": "wearables"
+    },
+    {
+      "id": "backpack",
+      "name": "Backpack",
+      "file": "backpack.png",
+      "category": "wearables"
+    },
+    {
+      "id": "suitcase",
+      "name": "Suitcase",
+      "file": "suitcase.png",
+      "category": "wearables"
+    },
+    {
+      "id": "chair",
+      "name": "Chair",
+      "file": "chair.png",
+      "category": "furniture"
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "file": "table.png",
+      "category": "furniture"
+    },
+    {
+      "id": "sofa",
+      "name": "Sofa",
+      "file": "sofa.png",
+      "category": "furniture"
+    },
+    {
+      "id": "bed",
+      "name": "Bed",
+      "file": "bed.png",
+      "category": "furniture"
+    },
+    {
+      "id": "bench",
+      "name": "Park Bench",
+      "file": "bench.png",
+      "category": "furniture"
+    },
+    {
+      "id": "desk",
+      "name": "Classroom Desk",
+      "file": "desk.png",
+      "category": "classroom"
+    },
+    {
+      "id": "blackboard",
+      "name": "Blackboard",
+      "file": "blackboard.png",
+      "category": "classroom"
+    },
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "file": "chalk.png",
+      "category": "classroom"
+    },
+    {
+      "id": "globe",
+      "name": "Globe",
+      "file": "globe.png",
+      "category": "classroom"
+    },
+    {
+      "id": "car",
+      "name": "Car",
+      "file": "car.png",
+      "category": "vehicles"
+    },
+    {
+      "id": "bike",
+      "name": "Bicycle",
+      "file": "bike.png",
+      "category": "vehicles"
+    },
+    {
+      "id": "scooter",
+      "name": "Scooter",
+      "file": "scooter.png",
+      "category": "vehicles"
+    },
+    {
+      "id": "bus",
+      "name": "Bus",
+      "file": "bus.png",
+      "category": "vehicles"
+    },
+    {
+      "id": "plant",
+      "name": "Potted Plant",
+      "file": "plant.png",
+      "category": "nature"
+    },
+    {
+      "id": "tree",
+      "name": "Tree",
+      "file": "tree.png",
+      "category": "nature"
+    },
+    {
+      "id": "flower",
+      "name": "Flower Pot",
+      "file": "flower.png",
+      "category": "nature"
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "file": "apple.png",
+      "category": "food"
+    },
+    {
+      "id": "banana",
+      "name": "Banana",
+      "file": "banana.png",
+      "category": "food"
+    },
+    {
+      "id": "sandwich",
+      "name": "Sandwich",
+      "file": "sandwich.png",
+      "category": "food"
+    },
+    {
+      "id": "cocoa",
+      "name": "Cocoa Mug",
+      "file": "cocoa.png",
+      "category": "food"
+    },
+    {
+      "id": "tea",
+      "name": "Tea Cup",
+      "file": "tea.png",
+      "category": "food"
+    },
+    {
+      "id": "water",
+      "name": "Water Glass",
+      "file": "water.png",
+      "category": "food"
+    },
+    {
+      "id": "cup",
+      "name": "Cup",
+      "file": "cup.png",
+      "category": "food"
+    },
+    {
+      "id": "plate",
+      "name": "Plate",
+      "file": "plate.png",
+      "category": "food"
+    },
+    {
+      "id": "bottle",
+      "name": "Bottle",
+      "file": "bottle.png",
+      "category": "food"
+    },
+    {
+      "id": "lamp",
+      "name": "Desk Lamp",
+      "file": "lamp.png",
+      "category": "office"
+    },
+    {
+      "id": "stapler",
+      "name": "Stapler",
+      "file": "stapler.png",
+      "category": "office"
+    },
+    {
+      "id": "folder",
+      "name": "Folder",
+      "file": "folder.png",
+      "category": "office"
+    },
+    {
+      "id": "printer",
+      "name": "Printer",
+      "file": "printer.png",
+      "category": "office"
+    },
+    {
+      "id": "clock",
+      "name": "Wall Clock",
+      "file": "clock.png",
+      "category": "office"
+    },
+    {
+      "id": "pan",
+      "name": "Frying Pan",
+      "file": "pan.png",
+      "category": "kitchen"
+    },
+    {
+      "id": "pot",
+      "name": "Cooking Pot",
+      "file": "pot.png",
+      "category": "kitchen"
+    },
+    {
+      "id": "fridge",
+      "name": "Fridge",
+      "file": "fridge.png",
+      "category": "kitchen"
+    },
+    {
+      "id": "stove",
+      "name": "Stove",
+      "file": "stove.png",
+      "category": "kitchen"
+    },
+    {
+      "id": "cricket_bat",
+      "name": "Cricket Bat",
+      "file": "cricket_bat.png",
+      "category": "sports"
+    },
+    {
+      "id": "cricket_ball",
+      "name": "Cricket Ball",
+      "file": "cricket_ball.png",
+      "category": "sports"
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "file": "football.png",
+      "category": "sports"
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "file": "basketball.png",
+      "category": "sports"
+    },
+    {
+      "id": "umbrella",
+      "name": "Umbrella",
+      "file": "umbrella.png",
+      "category": "everyday"
+    },
+    {
+      "id": "money",
+      "name": "Money",
+      "file": "money.png",
+      "category": "everyday"
+    },
+    {
+      "id": "gift",
+      "name": "Gift Box",
+      "file": "gift.png",
+      "category": "everyday"
+    },
+    {
+      "id": "balloon",
+      "name": "Balloon",
+      "file": "balloon.png",
+      "category": "everyday"
+    },
+    {
+      "id": "key",
+      "name": "Key",
+      "file": "key.png",
+      "category": "everyday"
+    },
+    {
+      "id": "boat",
+      "name": "Paper Boat",
+      "file": "boat.png",
+      "category": "everyday"
+    },
+    {
+      "id": "guitar",
+      "name": "Guitar",
+      "file": "guitar.png",
+      "category": "everyday"
+    },
+    {
+      "id": "paintbrush",
+      "name": "Paintbrush",
+      "file": "paintbrush.png",
+      "category": "everyday"
+    },
+    {
+      "id": "scissors",
+      "name": "Scissors",
+      "file": "scissors.png",
+      "category": "everyday"
+    },
+    {
+      "id": "mailbox",
+      "name": "Mailbox",
+      "file": "mailbox.png",
+      "category": "street"
+    },
+    {
+      "id": "streetlamp",
+      "name": "Street Lamp",
+      "file": "streetlamp.png",
+      "category": "street"
+    },
+    {
+      "id": "kite",
+      "name": "Kite",
+      "file": "kite.png",
+      "category": "everyday"
+    },
+    {
+      "id": "cone",
+      "name": "Traffic Cone",
+      "file": "cone.png",
+      "category": "street"
+    }
+  ],
+  "license": "MIT",
+  "origin": "original-vector"
+}

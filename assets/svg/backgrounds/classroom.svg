@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e8e0ce"/>
+            <stop offset="1" stop-color="#c4baa4"/>
+          </linearGradient>
+        </defs>
+        <rect width="1920" height="1080" fill="url(#sky)"/>
+        
+            <rect x="360" y="140" width="1200" height="480" fill="#2e5c48"/>
+            <rect x="390" y="170" width="1140" height="420" fill="#264e3e"/>
+            <rect x="200" y="700" width="320" height="160" fill="#a87a4e"/>
+            <rect x="1400" y="700" width="320" height="160" fill="#a87a4e"/>
+            <rect x="80" y="180" width="180" height="340" fill="#a8cee0"/>
+            <path d="M520 280 H900" stroke="#d9e4d8" stroke-width="8"/>
+            
+        <rect y="820" width="1920" height="260" fill="#966e4e"/>
+        </svg>
