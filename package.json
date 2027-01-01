@@ -55,12 +55,36 @@
       "package.json"
     ],
     "extraResources": [
-      { "from": "backend", "to": "backend", "filter": ["**/*", "!**/__pycache__/**", "!tests/**", "!**/.pytest_cache/**"] },
-      { "from": "assets", "to": "assets" },
-      { "from": "dist", "to": "dist" },
-      { "from": "scripts", "to": "scripts" },
-      { "from": "setup.bat", "to": "setup.bat" },
-      { "from": "launch.bat", "to": "launch.bat" }
+      {
+        "from": "backend",
+        "to": "backend",
+        "filter": [
+          "**/*",
+          "!**/__pycache__/**",
+          "!tests/**",
+          "!**/.pytest_cache/**"
+        ]
+      },
+      {
+        "from": "assets",
+        "to": "assets"
+      },
+      {
+        "from": "dist",
+        "to": "dist"
+      },
+      {
+        "from": "scripts",
+        "to": "scripts"
+      },
+      {
+        "from": "setup.bat",
+        "to": "setup.bat"
+      },
+      {
+        "from": "launch.bat",
+        "to": "launch.bat"
+      }
     ],
     "publish": [
       {
@@ -70,7 +94,9 @@
       }
     ],
     "win": {
-      "target": ["nsis"],
+      "target": [
+        "nsis"
+      ],
       "artifactName": "InkCast-Studio-Setup-${version}.exe"
     },
     "nsis": {
@@ -84,5 +110,9 @@
       "deleteAppDataOnUninstall": false,
       "differentialPackage": true
     }
+  },
+  "allowScripts": {
+    "electron@33.4.11": true,
+    "esbuild@0.25.12": true
   }
 }
